@@ -1,0 +1,9 @@
+
+target/
+*.log
+.env
+.env.*
+!.env.example
+application-local.properties
+.idea/
+.vscode/
